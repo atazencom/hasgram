@@ -1,0 +1,9 @@
+.env
+site/data/*
+!site/data/.gitkeep
+site/indir/*.apk
+app/build/
+app/.dart_tool/
+app/android/key.properties
+app/android/app/*.jks
+*.log

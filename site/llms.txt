@@ -1,0 +1,34 @@
+# Hasgram
+
+> Hasgram, Türkiye'de güncel altın fiyatlarını (alış / satış) gösteren ve altın hesaplamalarını ücretsiz yapan bir web sitesi ve mobil uygulamadır. Kayıt gerekmez. Değerler yaklaşıktır; kuyumcu fiyatı işçilik ve alış-satış farkı nedeniyle değişebilir. Hasgram yatırım tavsiyesi vermez.
+
+## Temel ölçüler
+- Gram altın (24 ayar): 1 g, 0,995 milyem kabul edilir
+- Çeyrek altın: 1,75 g, 22 ayar (0,916 milyem), yaklaşık 1,603 g has altın
+- Yarım altın: 3,50 g, 22 ayar, yaklaşık 3,206 g has altın
+- Tam altın: 7,00 g, 22 ayar, yaklaşık 6,412 g has altın
+- Ata / Cumhuriyet ve Reşat altını: 7,216 g, 22 ayar, yaklaşık 6,610 g has altın
+- Gremse (2,5'lik): 18,04 g, 22 ayar, yaklaşık 16,525 g has altın
+- Ayar milyemleri: 22 ayar 0,916; 18 ayar 0,750; 14 ayar 0,585
+- Altın zekâtı: nisap 80,18 g has altın, oran %2,5
+- Değer formülü: has altın gram fiyatı × ağırlık × milyem
+
+## Fiyat sayfaları
+- [Canlı altın fiyatları](https://hasgram.com.tr/): Gram, çeyrek, yarım, tam, ata, reşat, gremse, 22/18/14 ayar, gümüş, dolar, euro, sterlin ve ons için alış ve satış; altın türlerinin has altın içeriği tablosu
+- [Gram altın kaç TL?](https://hasgram.com.tr/gram-altin.php): Gram altın alış-satış fiyatı, 1-100 gram yaklaşık değerler, 995 ve 999,9 farkı
+- [Çeyrek altın fiyatı](https://hasgram.com.tr/ceyrek-altin-fiyati.php): Çeyrek alış-satış fiyatı, 1-20 adet yaklaşık değerler, kuyumcu fiyatı farkı
+- [22 ayar bilezik gram fiyatı](https://hasgram.com.tr/22-ayar-bilezik-gram-fiyati.php): 22 ayar gram fiyatı, işçilik ve hurda farkı
+
+## Hesaplama araçları
+- [Altın hesaplama](https://hasgram.com.tr/hesaplama.php): Param kaç altın eder, altınım kaç TL, kâr/zarar, birikim planı, bilezik ve işçilik, dönüştürme, karışık sepet, döviz ile altın, gümüş
+- [TL kaç çeyrek eder?](https://hasgram.com.tr/tl-kac-ceyrek.php): Bütçeyle kaç çeyrek alınır, ne kadar para artar
+- [Çeyrek altın kaç gram?](https://hasgram.com.tr/ceyrek-altin-kac-gram.php): Çeyrek, yarım, tam, ata ve gremse ağırlık tablosu, has karşılığı
+- [Düğün takısı hesaplama](https://hasgram.com.tr/dugun-takisi-hesaplama.php): Takılan altın ve bileziklerin toplam has gramı ve değeri
+- [Altın zekâtı hesaplama](https://hasgram.com.tr/zekat-hesaplama.php): Has gram toplamı, nisap kontrolü ve %2,5 zekât
+
+## Hakkında
+- [Hakkında ve yöntem](https://hasgram.com.tr/hakkinda.php): Fiyatların nasıl hesaplandığı, neyin dahil olmadığı, güncelleme sıklığı
+- [Sık sorulan sorular](https://hasgram.com.tr/sss.php): Ayar, milyem, alış-satış farkı, işçilik, nisap
+- [Uygulama](https://hasgram.com.tr/uygulama.php): Altın cüzdanı, fiyat alarmı, bütçe ve hesaplar (App Store ve Google Play'de ücretsiz)
+- [Gizlilik](https://hasgram.com.tr/gizlilik.php)
+- [İletişim](https://hasgram.com.tr/iletisim.php)
